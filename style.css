@@ -11,6 +11,7 @@
     --col5: #143e99;
     --bg-col1: #0D1B2A;
     --bg-col2: #E5E7EB;
+    --bg-col3: #EAEAF6;
 }
 
 *{
@@ -53,6 +54,18 @@
     font-family: var(--font1);
     font-weight: 700;
     transition: all 0.3s ease-in-out;
+}
+
+.common-head-text{
+    font-size: 50px;
+    font-family: var(--font1);
+}
+
+.common-details-text{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--font1);
+    color: var(--col1);
 }
 
 .mw-m{
@@ -158,11 +171,6 @@ header{
     gap: 50px;
 }
 
-.top-meet h1{
-    font-size: 50px;
-    font-family: var(--font1);
-}
-
 .bottom-meet{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -218,20 +226,6 @@ header{
     flex-direction: column;
     align-items: center;
     gap: 15px;
-}
-
-.spot-title{
-    font-size: 48px;
-    font-weight: 700;
-    font-family: var(--font1);
-    color: var(--bg-col1);
-}
-
-.spot-time{
-    font-size: 16px;
-    font-weight: 400;
-    font-family: var(--font1);
-    color: var(--col1);
 }
 
 .spot-bottom-price-cards{
@@ -290,4 +284,113 @@ hr{
 .middle-card{
     background-color: var(--bg-col1);
     color: var(--col3);
+}
+
+.event-schedule{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.event-top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.event-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.event-card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid var(--bg-col2);
+    padding: 25px;
+    border-radius: 15px;
+    min-width: 300px;
+    background-color: var(--bg-col3);
+    font-family: var(--font2);
+}
+
+.date{
+    font-size: 65px;
+    color: var(--col4);
+}
+
+.month{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--col5);
+}
+
+.event-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.e-name{
+    font-size: 25px;
+    color: #0284C7;
+}
+
+.e-day{
+    color: var(--col1);
+}
+
+.e-time, .e-location{
+    color: rgb(233, 128, 128);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.who-talk{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.speaker-name{
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--bg-col1);
+}
+
+.sessions{
+    color: var(--col1);
+}
+
+.event-gallary{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.gal-top{
+    text-align: center;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.event-images{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.e-img{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+
 }

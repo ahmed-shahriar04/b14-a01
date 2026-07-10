@@ -1,0 +1,1 @@
+I am creating an website there is a mising part before footer section. You will help to discuss which part should applicable for the section. This web project mainly a Developer conferance 2026 website. so you should give me a relative section for the missing section.
