@@ -320,6 +320,10 @@ header{
     color: var(--col3);
 }
 
+.single-card ul li{
+    font-weight: 350;
+}
+
 .single-card ul li i{
     font-size: 6px;
     color: var(--col4);
