@@ -27,6 +27,52 @@
 
 /*Common Items*/
 
+.common-list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.common-list li{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    align-items: center;
+}
+
+.common-list-small-gap{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.common-list-small-gap li{
+    list-style: none;
+}
+
+.common-hover-btn{
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.common-column-flex{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.common-row-flex{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.common-hr{
+    border: none;
+    margin-bottom: 20px;
+    border-top: 1px solid var(--bg-col2);
+}
+
 .common-btn{
     padding: 10px 25px;
     border: none;
@@ -137,7 +183,6 @@
 }
 
 .nav-end .nav-btn:hover{
-    cursor: pointer;
     background-color: var(--col5);
 }
 
@@ -184,7 +229,6 @@ header{
 }
 
 .hero-btn:hover{
-    cursor: pointer;
     background-color: var(--col5);
 }
 
@@ -262,36 +306,16 @@ header{
     margin-bottom: 20px;
 }
 
-hr{
-    margin-bottom: 20px;
-}
-
-.single-card ul{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.single-card ul li{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    list-style: none;
-}
-
 .c-btn1:hover{
-    cursor: pointer;
     background-color: var(--col4);
     color: var(--col3);
 }
 
 .c-btn2:hover{
-    cursor: pointer;
     background-color: var(--col5);
 }
 
 .c-btn3:hover{
-    cursor: pointer;
     background-color: var(--col2);
     color: var(--col3);
 }
@@ -496,11 +520,6 @@ hr{
     color: var(--col10);
 }
 
-.social-links ul li i:hover{
-    cursor: pointer;
-    background-color: #143e99;
-}
-
 .social-links ul li i{
     background-color: var(--col4);
     width: 40px;
@@ -510,6 +529,10 @@ hr{
     align-items: center;
     justify-content: center;
     transition: all 0.3s ease-in-out;
+}
+
+.social-links ul li i:hover{
+    background-color: var(--col5);
 }
 
 .foot-right{
@@ -529,23 +552,6 @@ hr{
     gap: 20px;
 }
 
-.quick-links ul{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.contact ul{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.quick-links ul li{
-    list-style: none;
-}
-
-
 .quick-links ul li a{
     text-decoration: none;
     color: var(--col3);
@@ -554,14 +560,6 @@ hr{
 
 .quick-links ul li a:hover{
     color: var(--col4);
-}
-
-.contact ul li{
-    list-style: none;
-}
-
-hr{
-    text-align: center;
 }
 
 .foot-bottom{
