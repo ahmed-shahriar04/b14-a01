@@ -9,6 +9,12 @@
     --col3: #ffffff;
     --col4: #2563EB;
     --col5: #143e99;
+    --col6: #ef4444;
+    --col7: #6b7280;
+    --col8: #888;
+    --col9: #0284C7;
+    --col10: #EEF4FF;
+    --col11: #DBEAFE;
     --bg-col1: #0D1B2A;
     --bg-col2: #E5E7EB;
     --bg-col3: #EAEAF6;
@@ -80,6 +86,10 @@
     flex-direction: column;
     gap: 20px;
     margin-bottom: 50px;
+}
+
+.common-shadow{
+    box-shadow: 0 20px 40px rgb(219, 219, 219);
 }
 
 .mw-m{
@@ -185,7 +195,7 @@ header{
 }
 
 .speakers-card{
-    border: 1px solid #e5e7eb;
+    border: 1px solid var(--bg-col2);
     border-radius: 15px;
     overflow: hidden;
 }
@@ -237,7 +247,7 @@ header{
 .card-tag{
     font-size: 13px;
     font-weight: 600;
-    color: #888;
+    color: var(--col8);
 }
 
 .card-price{
@@ -248,7 +258,7 @@ header{
 .person{
     font-size: 13px;
     font-weight: 400;
-    color: #888;
+    color: var(--col8);
     margin-bottom: 20px;
 }
 
@@ -267,6 +277,23 @@ hr{
     align-items: center;
     gap: 10px;
     list-style: none;
+}
+
+.c-btn1:hover{
+    cursor: pointer;
+    background-color: var(--col4);
+    color: var(--col3);
+}
+
+.c-btn2:hover{
+    cursor: pointer;
+    background-color: var(--col5);
+}
+
+.c-btn3:hover{
+    cursor: pointer;
+    background-color: var(--col2);
+    color: var(--col3);
 }
 
 .single-card ul li i{
@@ -288,24 +315,35 @@ hr{
 .event-card{
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    border: 1px solid var(--bg-col2);
-    padding: 25px;
-    border-radius: 15px;
     min-width: 300px;
-    background-color: var(--bg-col3);
+    gap: 30px;
+    border: 1px solid var(--bg-col2);
+    padding: 28px;
+    border-radius: 20px;
+    background-color: var(--col3);
     font-family: var(--font2);
 }
 
+.date-month{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    background: var(--col10);
+    border-radius: 18px;
+}
+
 .date{
-    font-size: 65px;
+    font-size: 42px;
     color: var(--col4);
 }
 
 .month{
-    font-size: 20px;
-    font-weight: 600;
-    color: var(--col5);
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: var(--col4);
 }
 
 .event-content{
@@ -315,24 +353,45 @@ hr{
 }
 
 .e-name{
-    font-size: 25px;
-    color: #0284C7;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--col9);
 }
 
 .e-day{
-    color: var(--col1);
-}
-
-.e-time, .e-location{
-    color: rgb(233, 128, 128);
-    font-size: 20px;
+    display: flex;
+    width: fit-content;
+    padding: 5px 12px;
+    background: var(--col11);
+    color: var(--col4);
+    border-radius: 50px;
+    font-size: 14px;
     font-weight: 600;
 }
 
+.e-time{
+    color: var(--col6);
+    font-size: 18px;
+}
+
+.e-location{
+    color: var(--col7);
+    font-size: 17px;
+}
+
+.e-location i{
+    color: var(--col6);
+}
+
 .who-talk{
+    border-top: 1px solid var(--col1);
+    padding-top: 18px;
     display: flex;
     flex-direction: column;
     gap: 20px;
+    font-size: 16px;
+    color: var(--col1);
+    margin-bottom: 10px;
 }
 
 .speaker-name{
@@ -341,8 +400,19 @@ hr{
     color: var(--bg-col1);
 }
 
+.speaker-name i{
+    color: var(--col4);
+    margin-right: 8px;
+}
+
 .sessions{
     color: var(--col1);
+    border-radius: 30px;
+    width: fit-content;
+    padding: 6px 14px;
+    font-weight: 600;
+    background-color: var(--col10);
+    color: var(--col4);
 }
 
 .event-images{
@@ -419,17 +489,27 @@ hr{
 
 .social-links ul li{
     list-style: none;
+}
+
+.social-links ul li a{
+    text-decoration: none;
+    color: var(--col10);
+}
+
+.social-links ul li i:hover{
     cursor: pointer;
+    background-color: #143e99;
 }
 
 .social-links ul li i{
-    background-color: var(--col1);
+    background-color: var(--col4);
     width: 40px;
     height: 40px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: all 0.3s ease-in-out;
 }
 
 .foot-right{
@@ -465,9 +545,15 @@ hr{
     list-style: none;
 }
 
+
 .quick-links ul li a{
     text-decoration: none;
     color: var(--col3);
+    transition: all 0.3s ease-in-out;
+}
+
+.quick-links ul li a:hover{
+    color: var(--col4);
 }
 
 .contact ul li{
@@ -497,4 +583,9 @@ hr{
     text-decoration: none;
     color: var(--col3);
     font-weight: 700;
+    transition: all 0.3s ease-in-out;
+}
+
+.right-items a:hover{
+    color: var(--col4);
 }
